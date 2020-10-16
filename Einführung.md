@@ -1,0 +1,1 @@
+# Dieses Wiki erklärt SoooS
