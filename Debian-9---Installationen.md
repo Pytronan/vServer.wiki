@@ -6,7 +6,8 @@
 
 ### htop
 **apt install htop**
-Danach "htop". Heraus kommt man mit F10.
+
+Um in die grafische Oberfläche zu kommen, muss "htop" eingegeben werden. Heraus kommt man mit F10.
 
 ### fail2ban
 **apt install fail2ban -y**
