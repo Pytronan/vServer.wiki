@@ -15,7 +15,7 @@ Danach "htop". Heraus kommt man mit F10.
 **apt install screen**
 
 ### Java 8
-**apt-get install default-jre && apt-get install default-jdk && apt-get install software-properties-common dirmngr && apt-get install software-properties-common dirmngr && apt update && apt-key adv --keyserver keyserver.ubuntu.com --recv-keys C2518248EEA14886 && apt-get install oracle-java8-installer && java -version**
+**apt-get install default-jre -y && apt-get install default-jdk && apt-get install software-properties-common dirmngr && apt-get install software-properties-common dirmngr && apt update && apt-key adv --keyserver keyserver.ubuntu.com --recv-keys C2518248EEA14886 && apt-get install oracle-java8-installer && java -version**
 
 Die Ausgabe sollte folgender Maßen aussehen:
 
