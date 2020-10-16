@@ -1,7 +1,3 @@
-# Debian 9 - Installationen
-
-
-
 ## One-Command Installationen
 
 
